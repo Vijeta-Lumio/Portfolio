@@ -674,8 +674,7 @@ section:nth-of-type(even) { background: #d4ecf9; }
     "head ."
     "phone ."
     "email ."
-    "loc ."
-    "action .";
+    "loc action";
   align-items: start;
 }
 .contact-head {
@@ -759,7 +758,7 @@ a.contact-value:hover { color: #5ba3d9; }
   justify-self: stretch;
   padding-bottom: 10px;
   display: flex;
-  justify-content: flex-start;
+  justify-content: flex-end;
 }
 .btn-resume {
   white-space: nowrap;
@@ -807,7 +806,7 @@ footer a { color: var(--black); text-decoration: none; font-weight: 600; }
   .hero-actions { justify-content: center; }
   .contact-layout { grid-template-columns: 1fr; grid-template-areas: "head" "phone" "email" "loc" "action"; }
   .contact-head { text-align: center; max-width: none; margin-bottom: 36px; }
-  .contact-action { align-self: auto; justify-self: stretch; padding-bottom: 0; justify-content: flex-start; }
+  .contact-action { align-self: auto; justify-self: stretch; padding-bottom: 0; justify-content: flex-end; }
   .nav-inner { padding: 12px 5vw; }
   .nav-link { padding: 8px 14px; font-size: 0.85rem; }
 }
