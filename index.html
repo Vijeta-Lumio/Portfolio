@@ -141,15 +141,20 @@
     <p>A selection of projects I'm proud of — from mobile apps to complete design systems.</p>
   </div>
 
-  <div class="projects-grid">
-    <article class="project reveal">
+  <div class="project-filter reveal" role="tablist" aria-label="Project categories">
+    <button type="button" class="filter-btn active" data-filter="phone" role="tab" aria-selected="true">Phone</button>
+    <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+  </div>
+
+  <div class="projects-grid" data-category="phone">
+    <article class="project reveal" data-category="phone">
       <div class="project-cover">
         <video src="assets/WhatsApp Video 2026-12-08 at 8.51.00 PM.mp4" autoplay loop muted playsinline aria-label="Workpilot demo"></video>
       </div>
       <div class="project-body">
         <h3>Workpilot</h3>
         <div class="tag-row">
-          <span class="tag">Web App</span>
+          <span class="tag">Mobile App</span>
           <span class="tag">UX Research</span>
           <span class="tag">Prototype</span>
         </div>
@@ -157,7 +162,22 @@
       </div>
     </article>
 
-    <article class="project reveal">
+    <article class="project reveal" data-category="phone">
+      <div class="project-cover">
+        <video src="assets/WhatsApp Video 2026-12-08 at 8.52.46 PM.mp4" autoplay loop muted playsinline aria-label="Candle Website demo"></video>
+      </div>
+      <div class="project-body">
+        <h3>Candle Website</h3>
+        <div class="tag-row">
+          <span class="tag">Mobile App</span>
+          <span class="tag">Visual Design</span>
+          <span class="tag">Figma</span>
+        </div>
+        <a href="https://www.behance.net/gallery/228656499/candle-website" target="_blank" rel="noopener" class="project-link">View Case Study <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </article>
+
+    <article class="project reveal" data-category="phone">
       <div class="project-cover">
         <video src="assets/WhatsApp Video 2026-12-08 at 8.51.49 PM.mp4" autoplay loop muted playsinline aria-label="Health Tracker demo"></video>
       </div>
@@ -172,17 +192,18 @@
       </div>
     </article>
 
-    <article class="project reveal">
+    <article class="project reveal" data-category="web">
       <div class="project-cover">
-        <video src="assets/WhatsApp Video 2026-12-08 at 8.52.46 PM.mp4" autoplay loop muted playsinline aria-label="Candle Website demo"></video>
+        <img src="assets/Mockup Result.png" alt="Candle E-commerce Website Redesign mockup">
       </div>
       <div class="project-body">
-        <h3>Candle Website</h3>
+        <h3>Candle E-commerce Website Redesign</h3>
         <div class="tag-row">
           <span class="tag">Website</span>
-          <span class="tag">Visual Design</span>
-          <span class="tag">Figma</span>
+          <span class="tag">E-commerce</span>
+          <span class="tag">UI Design</span>
         </div>
+        <a href="https://www.behance.net/gallery/259776743/Candle-E-commerce-Website-Redesign" target="_blank" rel="noopener" class="project-link">View Case Study <i class="fas fa-arrow-right"></i></a>
       </div>
     </article>
   </div>

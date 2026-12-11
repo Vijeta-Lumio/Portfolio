@@ -215,6 +215,37 @@
   });
 })();
 
+/* ===== Project category filter ===== */
+(function initProjectFilter() {
+  const buttons = document.querySelectorAll('.filter-btn');
+  const grid = document.querySelector('.projects-grid');
+  const projects = document.querySelectorAll('.project[data-category]');
+  if (!buttons.length || !grid || !projects.length) return;
+
+  function applyFilter(filter) {
+    grid.setAttribute('data-category', filter);
+    projects.forEach((project) => {
+      const match = project.dataset.category === filter;
+      project.classList.toggle('is-hidden', !match);
+      if (match) project.classList.add('visible');
+    });
+  }
+
+  buttons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      if (btn.classList.contains('active')) return;
+      buttons.forEach((b) => {
+        const selected = b === btn;
+        b.classList.toggle('active', selected);
+        b.setAttribute('aria-selected', selected ? 'true' : 'false');
+      });
+      applyFilter(btn.dataset.filter);
+    });
+  });
+
+  applyFilter('phone');
+})();
+
 /* ===== Scroll spy navigation ===== */
 (function initScrollSpy() {
   const links = document.querySelectorAll('.nav-link');
